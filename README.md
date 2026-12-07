@@ -1,4 +1,4 @@
-## Hi, I'm Leo 👋
+## Hi, I'm Leo
 
 I'm **Xinrui (Leo) Liu**, a software engineer and undergrad at **Carnegie Mellon University**, double majoring in Artificial Intelligence and Information Systems (Class of 2028).
 
