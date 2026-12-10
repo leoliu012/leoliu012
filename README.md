@@ -39,4 +39,4 @@ I also bring ML into that work. At the **Zhao Biophotonics Lab** I build deep-le
 ---
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/xinrui-liu-67737a235) · [Email](mailto:leo.xinrui.liu@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/leo-liu-67737a235/) · [Email](mailto:leo.xinrui.liu@gmail.com)
